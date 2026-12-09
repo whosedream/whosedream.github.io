@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Zijun Hu" />
+    <meta
+      name="description"
+      content="Zijun Hu (胡自骏) — M.S. Student in Software Engineering at Beijing Institute of Technology. Agent Infrastructure, AI Applications, and Open-Source Agent Systems."
+    />
+    <meta property="og:title" content="Zijun Hu" />
+    <meta
+      property="og:description"
+      content="M.S. Student at Beijing Institute of Technology · Agent Infrastructure & AI Applications"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://whosedream.github.io/" />
+    <title>Zijun Hu</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script>
+      (() => {
+        try {
+          const savedTheme = localStorage.getItem("theme");
+          const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          const theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : prefersDark ? "dark" : "light";
+          document.documentElement.dataset.theme = theme;
+
+          const savedLang = localStorage.getItem("lang");
+          if (savedLang === "zh" || savedLang === "en") {
+            document.documentElement.dataset.lang = savedLang;
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <nav class="topbar" aria-label="Page preferences">
+        <div class="controls">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true">EN</button>
+            <span class="sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+          </div>
+          <button
+            type="button"
+            class="theme-btn"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Toggle color theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <main>
+        <header class="hero">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              <span class="hero-name" data-i18n="name">Zijun Hu</span>
+              <span class="hero-alt-name" data-i18n="altName">胡自骏</span>
+            </h1>
+            <p class="hero-role" data-i18n="role">
+              M.S. Student in Software Engineering · Beijing Institute of Technology
+            </p>
+            <p class="hero-meta" data-i18n="meta">
+              Beijing, China · Agent Infrastructure &amp; AI Applications
+            </p>
+
+            <ul class="social-links" aria-label="Contact and profiles">
+              <li>
+                <a class="social-link" href="mailto:whosedream@foxmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span>whosedream@foxmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://github.com/whosedream" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                  <span>github.com/whosedream</span>
+                </a>
+              </li>
+              <!-- Optional future links: uncomment when ready
+              <li>
+                <a class="social-link" href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener noreferrer">
+                  <span>Google Scholar</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://x.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">
+                  <span>X / Twitter</span>
+                </a>
+              </li>
+              -->
+            </ul>
+          </div>
+
+          <figure class="hero-photo">
+            <img
+              src="assets/photo.jpg"
+              alt="Portrait of Zijun Hu"
+              width="768"
+              height="1024"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </figure>
+        </header>
+
+        <section class="bio" aria-label="Biography">
+          <p data-i18n-html="bio1">
+            I am an M.S. student in Software Engineering at
+            <strong>Beijing Institute of Technology</strong> (2025–2027), after receiving my
+            B.S. in Computer Science and Technology from
+            <strong>China University of Petroleum (East China)</strong> (2020–2024). Previously, I
+            interned as an AI Applications Intern at <strong>Huawei ICT BG</strong> (Data
+            Communication Product Line), working on agent harnesses, sandboxed execution, and
+            automated verification for network inspection workflows.
+          </p>
+          <p data-i18n-html="bio2">
+            My work centers on <strong>Agent Infrastructure</strong> and
+            <strong>AI Applications</strong>—building reliable agent harnesses, prompt-cache-aware
+            runtimes, extensible plugin systems, and multimodal retrieval pipelines (currently
+            working on <strong>nsDS</strong>, a neural-symbolic video retrieval system under an NSFC
+            Key Project). I also contribute upstream to open-source AI agent runtimes and coding
+            harnesses.
+          </p>
+        </section>
+
+        <section class="section-block" aria-labelledby="oss-heading">
+          <h2 id="oss-heading" data-i18n="ossHeading">Selected Open-Source PRs</h2>
+          <ul class="pr-list">
+            <li data-i18n-html="pr1">
+              <span class="pr-head">
+                <a href="https://github.com/stablyai/orca/pull/61193" target="_blank" rel="noopener noreferrer"><code>stablyai/orca#61193</code></a>
+                <span class="pr-note">(from <a href="https://github.com/stablyai/orca/pull/54832" target="_blank" rel="noopener noreferrer">#54832</a>)</span>
+              </span>
+              — Added declarative <code>left</code>/<code>right</code> alignment for plugin
+              <code>statusBarItems</code>, Manifest v2 schema &amp; engine-floor gating, and
+              display-only update approval handling.
+            </li>
+            <li data-i18n-html="pr2">
+              <span class="pr-head">
+                <a href="https://github.com/NousResearch/hermes-agent/pull/166303" target="_blank" rel="noopener noreferrer"><code>NousResearch/hermes-agent#166303</code></a>
+                <span class="pr-note">(from <a href="https://github.com/NousResearch/hermes-agent/pull/166259" target="_blank" rel="noopener noreferrer">#166259</a>)</span>
+              </span>
+              — Preserved static system-prompt cache prefixes on non-routed background review forks
+              so forked agents reuse the parent's warm prompt cache.
+            </li>
+            <li data-i18n-html="pr3">
+              <span class="pr-head">
+                <a href="https://github.com/QwenLM/qwen-code/pull/19500" target="_blank" rel="noopener noreferrer"><code>QwenLM/qwen-code#19500</code></a>
+              </span>
+              — Hardened the browser-use native-host test harness against uncaught stdin
+              <code>EPIPE</code> and child-exit stream teardown races.
+            </li>
+            <li data-i18n-html="pr4">
+              <span class="pr-head">
+                <a href="https://github.com/amosblomqvist/learnharness/pull/1216" target="_blank" rel="noopener noreferrer"><code>amosblomqvist/learnharness#1216</code></a>
+              </span>
+              — Fixed Claude Code CLI binary resolution across PATH, WinGet, and Scoop to select the
+              first executable meeting the minimum version floor.
+            </li>
+          </ul>
+        </section>
+
+        <section class="section-block" aria-labelledby="interests-heading">
+          <h2 id="interests-heading" data-i18n="interestsHeading">Research &amp; Engineering Focus</h2>
+          <ul class="interest-list">
+            <li data-i18n-html="interest1">
+              <strong>Agent Harness &amp; Runtime Engineering</strong> — Task-scoped orchestration,
+              prompt-cache-aware agent forking, progressive skill loading, and regression-gated
+              skill evolution.
+            </li>
+            <li data-i18n-html="interest2">
+              <strong>Sandboxed Execution &amp; Reliability</strong> — Isolated runtimes (Docker /
+              gVisor), lease-based scheduling, idempotent task recovery, and resilient IPC/tool
+              harnesses.
+            </li>
+            <li data-i18n-html="interest3">
+              <strong>AI Applications &amp; Plugin Systems</strong> — Declarative plugin schemas,
+              desktop/remote multi-agent workflows, and cross-platform coding-agent tooling.
+            </li>
+            <li data-i18n-html="interest4">
+              <strong>Neural-Symbolic Multimodal Retrieval</strong> — Combining symbolic
+              spatio-temporal constraints (DuckDB / nsQL) with VLM evidence verification for
+              fine-grained video search.
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span data-i18n="footerCopy">© 2026 Zijun Hu</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="https://github.com/whosedream" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="mailto:whosedream@foxmail.com" data-i18n="footerEmail">Email</a>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
