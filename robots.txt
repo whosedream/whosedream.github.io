@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://whosedream.github.io/sitemap.xml

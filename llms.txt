@@ -1,0 +1,50 @@
+# Zijun Hu (胡自骏)
+
+> M.S. Student in Software Engineering at Beijing Institute of Technology (2025–2027).
+> Focus: Agent Infrastructure, Agent Harnesses, Sandboxed Execution, and AI Applications.
+> Status: Open to 2027 Agent Infra internships and full-time roles.
+
+- Homepage: https://whosedream.github.io/
+- GitHub: https://github.com/whosedream
+- Email: whosedream@foxmail.com
+- Location: Beijing, China
+
+## Education
+
+- **Beijing Institute of Technology** — M.S. in Software Engineering (2025.09 – 2027.06, expected)
+- **China University of Petroleum (East China)** — B.S. in Computer Science and Technology (2020.09 – 2024.06)
+
+## Selected Merged Open-Source PRs
+
+- **bytedance/deer-flow#9123** (`Async Gateway`, 2026-12): https://github.com/bytedance/deer-flow/pull/9123
+  Built the channel inbound-ingest `httpx.AsyncClient` lazily and off the Gateway asyncio event loop (`asyncio.to_thread`) with `await_drained` teardown and blocking-I/O regression tests, skipping synchronous TLS trust-store loads for inline-byte attachments.
+- **stablyai/orca#61193** (carried over from `#54832`, `Plugin Schema`, 2026-12): https://github.com/stablyai/orca/pull/61193
+  Added declarative `left`/`right` alignment for plugin `statusBarItems`, Manifest v2 schema & engine-floor gating, and display-only update approval handling.
+- **NousResearch/hermes-agent#166303** (author commit from `#166259`, `Prompt Cache`, 2026-12): https://github.com/NousResearch/hermes-agent/pull/166303
+  Preserved static system-prompt cache prefixes on non-routed background review forks so forked agents reuse the parent's warm prompt cache without breaking routed isolation.
+- **QwenLM/qwen-code#19500** (`IPC Harness`, 2026-12): https://github.com/QwenLM/qwen-code/pull/19500
+  Hardened the browser-use native-host test harness against uncaught stdin `EPIPE` and child-exit stream teardown races in Linux CI.
+- **amosblomqvist/learnharness#1216** (`CLI Runtime`, 2026-12): https://github.com/amosblomqvist/learnharness/pull/1216
+  Fixed Claude Code CLI binary discovery across PATH, WinGet, and Scoop to select the first executable meeting the minimum version floor.
+
+## Selected Systems & Experience
+
+### Huawei ICT BG · Data Communication Product Line (2026.07 – 2026.09)
+AI Applications Intern (Outstanding Intern) — Pi Agent Harness & gVisor Sandbox
+- Built a network-inspection script generation and verification harness on Pi Agent SDK with per-tenant/node queue scheduling, heartbeat leases, and monotonic generation fencing.
+- Isolated per-case Jython execution in Docker + gVisor with external credential boundaries and confirmed teardown before quota release.
+- Built an AST/DAG deterministic verifier with regression-gated Skill patch evolution and version-scoped repair memory.
+- Verified 163/190 (85.8%) test pass rate with on-demand repair at ~7 min/rule single-run average.
+
+### nsDS · Resumable Video Query Agent Runtime (2025.10 – Present)
+NSFC Key Project, Beijing Institute of Technology — DuckDB / MCP / Linux Landlock / VLM
+- Modeled complex spatio-temporal video retrieval as a persistent DuckDB-backed state machine (pending windows, 3-valued evidence table, unchecked list) with reference-only context and zero-rerun resume.
+- Combined DuckDB 3-valued adjudication with sensitivity-driven VLM verification and Linux Landlock read-only evaluation isolation.
+- Improved Recall@5 from 39% to 81% (MRR@5 0.271 -> 0.670) on 100 single-answer queries over vector-only retrieval.
+
+## Engineering Focus
+
+- **Agent Harness & Runtime Engineering**: Task-scoped orchestration, prompt-cache-aware agent forking, resumable checkpoint state machines, regression-gated skill evolution.
+- **Sandboxed Execution & Isolation**: Docker / gVisor / Linux Landlock isolation, externalized credential boundaries, heartbeat lease scheduling, generation fencing.
+- **Async Gateways & Plugin Systems**: Non-blocking Python `asyncio` I/O, resilient subprocess/IPC harnesses, declarative plugin schemas (Manifest v2), cross-platform coding-agent CLI runtimes.
+- **Neural-Symbolic Multimodal Retrieval**: DuckDB / nsQL symbolic spatio-temporal adjudication, budgeted VLM evidence verification, leak-free evaluation harnesses.

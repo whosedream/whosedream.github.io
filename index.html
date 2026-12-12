@@ -6,17 +6,58 @@
     <meta name="author" content="Zijun Hu" />
     <meta
       name="description"
-      content="Zijun Hu (胡自骏) — M.S. Student in Software Engineering at Beijing Institute of Technology. Agent Infrastructure, AI Applications, and Open-Source Agent Systems."
+      content="Zijun Hu (胡自骏) — M.S. Student in Software Engineering at Beijing Institute of Technology. Agent Infrastructure, Agent Harnesses, Sandboxed Execution, and Open-Source AI Systems."
     />
-    <meta property="og:title" content="Zijun Hu" />
+    <link rel="canonical" href="https://whosedream.github.io/" />
+    <meta property="og:title" content="Zijun Hu — Agent Infrastructure & AI Applications" />
     <meta
       property="og:description"
-      content="M.S. Student at Beijing Institute of Technology · Agent Infrastructure & AI Applications"
+      content="M.S. Student at Beijing Institute of Technology · Ex-Huawei ICT BG Intern · Upstream contributor to DeerFlow, Orca, Hermes Agent, Qwen Code, and LearnHarness."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://whosedream.github.io/" />
+    <meta property="og:image" content="https://whosedream.github.io/assets/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Zijun Hu — Agent Infrastructure & AI Applications" />
+    <meta
+      name="twitter:description"
+      content="M.S. Student at BIT · Agent Harnesses, Sandboxed Execution, Prompt-Cache Runtimes & Upstream Open-Source Contributor."
+    />
+    <meta name="twitter:image" content="https://whosedream.github.io/assets/og-card.png" />
     <title>Zijun Hu</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Zijun Hu",
+        "alternateName": "胡自骏",
+        "url": "https://whosedream.github.io/",
+        "image": "https://whosedream.github.io/assets/photo.jpg",
+        "email": "mailto:whosedream@foxmail.com",
+        "jobTitle": "M.S. Student in Software Engineering",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Beijing Institute of Technology"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "China University of Petroleum (East China)"
+        },
+        "sameAs": [
+          "https://github.com/whosedream"
+        ],
+        "knowsAbout": [
+          "AI Agent Infrastructure",
+          "Agent Harness Engineering",
+          "Sandboxed Execution (Docker, gVisor, Landlock)",
+          "Prompt Caching & Context Engineering",
+          "Neural-Symbolic Multimodal Retrieval"
+        ]
+      }
+    </script>
     <script>
       (() => {
         try {
@@ -36,9 +77,14 @@
   </head>
   <body>
     <div class="page">
-      <nav class="topbar" aria-label="Page preferences">
+      <nav class="topbar" aria-label="Page navigation and preferences" data-i18n-attr="aria-label:navAria">
+        <div class="section-nav">
+          <a href="#prs" data-i18n="navPrs">PRs</a>
+          <a href="#systems" data-i18n="navSystems">Systems</a>
+          <a href="#focus" data-i18n="navFocus">Focus</a>
+        </div>
         <div class="controls">
-          <div class="lang-switch" role="group" aria-label="Language switch">
+          <div class="lang-switch" role="group" aria-label="Language switch" data-i18n-attr="aria-label:langAria">
             <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true">EN</button>
             <span class="sep" aria-hidden="true">/</span>
             <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="false">中文</button>
@@ -49,10 +95,11 @@
             id="theme-toggle"
             aria-label="Toggle color theme"
             title="Toggle color theme"
+            data-i18n-attr="aria-label:themeAria,title:themeAria"
           >
             <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l1.41 1.41"></path>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
             </svg>
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
@@ -74,9 +121,26 @@
             <p class="hero-meta" data-i18n="meta">
               Beijing, China · Agent Infrastructure &amp; AI Applications
             </p>
+            <p class="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="status">Open to 2027 Agent Infra Internships &amp; Full-Time Roles</span>
+            </p>
+          </div>
 
-            <ul class="social-links" aria-label="Contact and profiles">
-              <li>
+          <figure class="hero-photo">
+            <img
+              src="assets/photo.jpg"
+              alt="Portrait of Zijun Hu"
+              data-i18n-attr="alt:photoAlt"
+              width="768"
+              height="1024"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </figure>
+
+          <ul class="social-links" aria-label="Contact and profiles" data-i18n-attr="aria-label:contactAria">
+              <li class="email-group">
                 <a class="social-link" href="mailto:whosedream@foxmail.com">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <rect x="2" y="4" width="20" height="16" rx="2"></rect>
@@ -84,13 +148,40 @@
                   </svg>
                   <span>whosedream@foxmail.com</span>
                 </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email"
+                  data-copy-text="whosedream@foxmail.com"
+                  aria-label="Copy email address"
+                  title="Copy email address"
+                  data-i18n-attr="aria-label:copyAria,title:copyAria"
+                >
+                  <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                  <span class="copy-label" data-i18n="copyLabel">Copy</span>
+                </button>
               </li>
               <li>
                 <a class="social-link" href="https://github.com/whosedream" target="_blank" rel="noopener noreferrer">
                   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
                   </svg>
-                  <span>github.com/whosedream</span>
+                  <span>@whosedream</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="llms.txt">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <path d="M14 2v6h6M8 13h8M8 17h5"></path>
+                  </svg>
+                  <span>llms.txt</span>
                 </a>
               </li>
               <!-- Optional future links: uncomment when ready
@@ -105,107 +196,198 @@
                 </a>
               </li>
               -->
-            </ul>
-          </div>
-
-          <figure class="hero-photo">
-            <img
-              src="assets/photo.jpg"
-              alt="Portrait of Zijun Hu"
-              width="768"
-              height="1024"
-              decoding="async"
-              fetchpriority="high"
-            />
-          </figure>
+          </ul>
         </header>
 
-        <section class="bio" aria-label="Biography">
+        <section class="bio" aria-label="Biography" data-i18n-attr="aria-label:bioAria">
           <p data-i18n-html="bio1">
             I am an M.S. student in Software Engineering at
             <strong>Beijing Institute of Technology</strong> (2025–2027), after receiving my
             B.S. in Computer Science and Technology from
             <strong>China University of Petroleum (East China)</strong> (2020–2024). Previously, I
-            interned as an AI Applications Intern at <strong>Huawei ICT BG</strong> (Data
-            Communication Product Line), working on agent harnesses, sandboxed execution, and
-            automated verification for network inspection workflows.
+            interned as an AI Applications Intern (Outstanding Intern) at
+            <strong>Huawei ICT BG</strong> (Data Communication Product Line), building agent
+            harnesses, Docker/gVisor sandboxes, and deterministic verification loops for network
+            inspection workflows.
           </p>
           <p data-i18n-html="bio2">
-            My work centers on <strong>Agent Infrastructure</strong> and
-            <strong>AI Applications</strong>—building reliable agent harnesses, prompt-cache-aware
-            runtimes, extensible plugin systems, and multimodal retrieval pipelines (currently
-            working on <strong>nsDS</strong>, a neural-symbolic video retrieval system under an NSFC
-            Key Project). I also contribute upstream to open-source AI agent runtimes and coding
-            harnesses.
+            My engineering work centers on <strong>Agent Infrastructure</strong> and
+            <strong>AI Applications</strong>—making long-horizon tool-using agents fast, isolated,
+            cache-aware, and verifiable. Alongside my research on resumable neural-symbolic video
+            retrieval (<strong>nsDS</strong>, NSFC Key Project), I actively contribute upstream to
+            open-source agent runtimes and coding harnesses.
           </p>
         </section>
 
-        <section class="section-block" aria-labelledby="oss-heading">
-          <h2 id="oss-heading" data-i18n="ossHeading">Selected Open-Source PRs</h2>
+        <section class="section-block" id="prs" aria-labelledby="oss-heading">
+          <div class="section-header">
+            <h2 id="oss-heading" data-i18n="ossHeading">Selected Open-Source PRs</h2>
+            <span class="section-caption" data-i18n="ossCaption">5 merged upstream</span>
+          </div>
           <ul class="pr-list">
             <li data-i18n-html="pr1">
-              <span class="pr-head">
-                <a href="https://github.com/bytedance/deer-flow/pull/9123" target="_blank" rel="noopener noreferrer"><code>bytedance/deer-flow#9123</code></a>
-              </span>
-              — Built the channel inbound-ingest <code>httpx.AsyncClient</code> lazily and off the
-              Gateway asyncio event loop (<code>asyncio.to_thread</code>), skipping synchronous TLS
-              trust-store loads for inline-byte attachments.
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/bytedance/deer-flow/pull/9123" target="_blank" rel="noopener noreferrer"><code>bytedance/deer-flow#9123</code></a>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">Async Gateway</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Built the channel inbound-ingest <code>httpx.AsyncClient</code> lazily and off the
+                Gateway asyncio event loop (<code>asyncio.to_thread</code>) with
+                <code>await_drained</code> teardown and blocking-I/O regression tests, skipping
+                synchronous TLS trust-store loads for inline-byte attachments.
+              </p>
             </li>
             <li data-i18n-html="pr2">
-              <span class="pr-head">
-                <a href="https://github.com/stablyai/orca/pull/61193" target="_blank" rel="noopener noreferrer"><code>stablyai/orca#61193</code></a>
-                <span class="pr-note">(from <a href="https://github.com/stablyai/orca/pull/54832" target="_blank" rel="noopener noreferrer">#54832</a>)</span>
-              </span>
-              — Added declarative <code>left</code>/<code>right</code> alignment for plugin
-              <code>statusBarItems</code>, Manifest v2 schema &amp; engine-floor gating, and
-              display-only update approval handling.
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/stablyai/orca/pull/61193" target="_blank" rel="noopener noreferrer"><code>stablyai/orca#61193</code></a>
+                  <span class="pr-note">(from <a href="https://github.com/stablyai/orca/pull/54832" target="_blank" rel="noopener noreferrer">#54832</a>)</span>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">Plugin Schema</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Added declarative <code>left</code>/<code>right</code> alignment for plugin
+                <code>statusBarItems</code>, Manifest v2 schema &amp; engine-floor gating, and
+                display-only update approval handling.
+              </p>
             </li>
             <li data-i18n-html="pr3">
-              <span class="pr-head">
-                <a href="https://github.com/NousResearch/hermes-agent/pull/166303" target="_blank" rel="noopener noreferrer"><code>NousResearch/hermes-agent#166303</code></a>
-                <span class="pr-note">(from <a href="https://github.com/NousResearch/hermes-agent/pull/166259" target="_blank" rel="noopener noreferrer">#166259</a>)</span>
-              </span>
-              — Preserved static system-prompt cache prefixes on non-routed background review forks
-              so forked agents reuse the parent's warm prompt cache.
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/NousResearch/hermes-agent/pull/166303" target="_blank" rel="noopener noreferrer"><code>NousResearch/hermes-agent#166303</code></a>
+                  <span class="pr-note">(from <a href="https://github.com/NousResearch/hermes-agent/pull/166259" target="_blank" rel="noopener noreferrer">#166259</a>)</span>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">Prompt Cache</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Preserved static system-prompt cache prefixes on non-routed background review forks
+                so forked agents maintain parent KV/prompt-cache parity without breaking routed
+                isolation.
+              </p>
             </li>
             <li data-i18n-html="pr4">
-              <span class="pr-head">
-                <a href="https://github.com/QwenLM/qwen-code/pull/19500" target="_blank" rel="noopener noreferrer"><code>QwenLM/qwen-code#19500</code></a>
-              </span>
-              — Hardened the browser-use native-host test harness against uncaught stdin
-              <code>EPIPE</code> and child-exit stream teardown races.
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/QwenLM/qwen-code/pull/19500" target="_blank" rel="noopener noreferrer"><code>QwenLM/qwen-code#19500</code></a>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">IPC Harness</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Hardened the browser-use native-host test harness against uncaught stdin
+                <code>EPIPE</code> and child-exit stream teardown races in Linux CI.
+              </p>
             </li>
             <li data-i18n-html="pr5">
-              <span class="pr-head">
-                <a href="https://github.com/amosblomqvist/learnharness/pull/1216" target="_blank" rel="noopener noreferrer"><code>amosblomqvist/learnharness#1216</code></a>
-              </span>
-              — Fixed Claude Code CLI binary resolution across PATH, WinGet, and Scoop to select the
-              first executable meeting the minimum version floor.
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/amosblomqvist/learnharness/pull/1216" target="_blank" rel="noopener noreferrer"><code>amosblomqvist/learnharness#1216</code></a>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">CLI Runtime</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Fixed Claude Code CLI binary discovery across PATH, WinGet, and Scoop to select the
+                first executable meeting the minimum version floor.
+              </p>
             </li>
           </ul>
+          <p class="section-more">
+            <a
+              href="https://github.com/search?q=is%3Apr+author%3Awhosedream+is%3Apublic&amp;type=pullrequests"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="ossMore"
+            >Browse all public upstream PRs on GitHub ↗</a>
+          </p>
         </section>
 
-        <section class="section-block" aria-labelledby="interests-heading">
-          <h2 id="interests-heading" data-i18n="interestsHeading">Research &amp; Engineering Focus</h2>
+        <section class="section-block" id="systems" aria-labelledby="systems-heading">
+          <div class="section-header">
+            <h2 id="systems-heading" data-i18n="systemsHeading">Selected Systems &amp; Experience</h2>
+          </div>
+          <div class="system-list">
+            <article class="system-item">
+              <div class="system-head">
+                <div>
+                  <h3 data-i18n="sys1Title">Huawei ICT BG · Data Communication Product Line</h3>
+                  <p class="system-sub" data-i18n="sys1Role">
+                    AI Applications Intern (Outstanding Intern) · Pi Agent Harness &amp; gVisor Sandbox
+                  </p>
+                </div>
+                <time class="system-date" datetime="2026-07/2026-09">2026.07 – 2026.09</time>
+              </div>
+              <p class="system-desc" data-i18n-html="sys1Desc">
+                Built a network-inspection script generation and verification harness on Pi Agent
+                SDK with per-tenant/node queue scheduling, heartbeat leases &amp; monotonic
+                generation fencing, Docker + gVisor per-case isolation (external credential
+                boundary), AST/DAG deterministic verification with regression-gated Skill patches,
+                and version-scoped repair memory. Achieved <strong>163/190 (85.8%)</strong> test
+                pass rate with on-demand repair at <strong>~7 min/rule</strong> single-run average.
+              </p>
+            </article>
+
+            <article class="system-item">
+              <div class="system-head">
+                <div>
+                  <h3 data-i18n="sys2Title">nsDS · Resumable Video Query Agent Runtime</h3>
+                  <p class="system-sub" data-i18n="sys2Role">
+                    NSFC Key Project · Beijing Institute of Technology · DuckDB / MCP / Linux Landlock
+                  </p>
+                </div>
+                <time class="system-date" datetime="2025-10" data-i18n="sys2Date">2025.10 – Present</time>
+              </div>
+              <p class="system-desc" data-i18n-html="sys2Desc">
+                Modeled complex spatio-temporal video retrieval as a persistent DuckDB-backed state
+                machine (pending windows, 3-valued evidence table, unchecked list) with
+                reference-only context, sensitivity-driven VLM verification, and Linux Landlock
+                read-only evaluation isolation. Improved <strong>Recall@5 from 39% to 81%</strong>
+                (<strong>MRR@5 0.271 → 0.670</strong>) on 100 single-answer queries over
+                vector-only retrieval.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-block" id="focus" aria-labelledby="interests-heading">
+          <div class="section-header">
+            <h2 id="interests-heading" data-i18n="interestsHeading">Engineering Focus</h2>
+          </div>
           <ul class="interest-list">
             <li data-i18n-html="interest1">
               <strong>Agent Harness &amp; Runtime Engineering</strong> — Task-scoped orchestration,
-              prompt-cache-aware agent forking, progressive skill loading, and regression-gated
-              skill evolution.
+              prompt-cache-aware agent forking, resumable checkpoint state machines, and
+              regression-gated skill evolution.
             </li>
             <li data-i18n-html="interest2">
-              <strong>Sandboxed Execution &amp; Reliability</strong> — Isolated runtimes (Docker /
-              gVisor), lease-based scheduling, idempotent task recovery, and resilient IPC/tool
-              harnesses.
+              <strong>Sandboxed Execution &amp; Isolation</strong> — Docker / gVisor / Linux
+              Landlock isolation, externalized credential boundaries, heartbeat lease scheduling,
+              and generation fencing.
             </li>
             <li data-i18n-html="interest3">
-              <strong>AI Applications &amp; Plugin Systems</strong> — Declarative plugin schemas,
-              desktop/remote multi-agent workflows, and cross-platform coding-agent tooling.
+              <strong>Async Gateways &amp; Plugin Systems</strong> — Non-blocking Python
+              <code>asyncio</code> I/O, resilient subprocess/IPC harnesses, declarative plugin
+              schemas (Manifest v2), and cross-platform coding-agent CLI runtimes.
             </li>
             <li data-i18n-html="interest4">
-              <strong>Neural-Symbolic Multimodal Retrieval</strong> — Combining symbolic
-              spatio-temporal constraints (DuckDB / nsQL) with VLM evidence verification for
-              fine-grained video search.
+              <strong>Neural-Symbolic Multimodal Retrieval</strong> — Combining DuckDB / nsQL
+              symbolic spatio-temporal adjudication with budgeted VLM evidence verification and
+              leak-free evaluation harnesses.
             </li>
           </ul>
         </section>
@@ -217,6 +399,8 @@
         <a href="https://github.com/whosedream" target="_blank" rel="noopener noreferrer">GitHub</a>
         <span class="dot" aria-hidden="true">·</span>
         <a href="mailto:whosedream@foxmail.com" data-i18n="footerEmail">Email</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="llms.txt">llms.txt</a>
       </footer>
     </div>
 

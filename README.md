@@ -1,6 +1,6 @@
 # whosedream.github.io
 
-Personal homepage for **Zijun Hu (胡自骏)** — zero-dependency static HTML/CSS/JS with EN/中文 switching and light/dark themes.
+Personal homepage for **Zijun Hu (胡自骏)** — zero-dependency static HTML/CSS/JS with EN/中文 switching, light/dark themes, machine-readable `llms.txt`, JSON-LD structured data, and a `1200×630` Open Graph preview card (`assets/og-card.png`).
 
 ## Local Preview
 
@@ -12,4 +12,4 @@ Then visit `http://localhost:8000`.
 
 ## Deploy to GitHub Pages
 
-Create a public repository named `whosedream/whosedream.github.io`, push the contents of this directory to `main`, and GitHub Pages will automatically serve `https://whosedream.github.io`.
+Push to `main` on `whosedream/whosedream.github.io`; GitHub Pages automatically builds and serves `https://whosedream.github.io/` (including `/llms.txt`, `/robots.txt`, and `/sitemap.xml`).
