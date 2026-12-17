@@ -16,6 +16,10 @@
 
 ## Selected Merged Open-Source PRs
 
+- **QwenLM/qwen-code#19510** (`MCP Runtime`, 2026-12): https://github.com/QwenLM/qwen-code/pull/19510
+  Exempted trusted first-party in-process `channel_loop` MCP bindings from wildcard `mcp.excluded` via exact `MCPServerConfig` ownership pinning and anti-spoofing guards, while enforcing `mcp.allowed` runtime admission and safe-mode semantics.
+- **google-gemini/gemini-cli#30597** (`Context & Cache`, 2026-12): https://github.com/google-gemini/gemini-cli/pull/30597
+  Made `collapseOlderFunctionResponses` idempotent and gated memory-pressure collapsing behind a `128 KiB` batch reclaimable-byte hysteresis threshold (`COLLAPSE_MIN_RECLAIMABLE_BYTES`) so implicit prompt caching stays intact across long sessions.
 - **bytedance/deer-flow#9123** (`Async Gateway`, 2026-12): https://github.com/bytedance/deer-flow/pull/9123
   Built the channel inbound-ingest `httpx.AsyncClient` lazily and off the Gateway asyncio event loop (`asyncio.to_thread`) with `await_drained` teardown and blocking-I/O regression tests, skipping synchronous TLS trust-store loads for inline-byte attachments.
 - **stablyai/orca#61193** (carried over from `#54832`, `Plugin Schema`, 2026-12): https://github.com/stablyai/orca/pull/61193

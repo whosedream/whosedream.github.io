@@ -12,7 +12,7 @@
     <meta property="og:title" content="Zijun Hu — Agent Infrastructure & AI Applications" />
     <meta
       property="og:description"
-      content="M.S. Student at Beijing Institute of Technology · Ex-Huawei ICT BG Intern · Upstream contributor to DeerFlow, Orca, Hermes Agent, Qwen Code, and LearnHarness."
+      content="M.S. Student at Beijing Institute of Technology · Ex-Huawei ICT BG Intern · Upstream contributor to Gemini CLI, DeerFlow, Qwen Code, Orca, Hermes Agent, and LearnHarness."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://whosedream.github.io/" />
@@ -222,10 +222,44 @@
         <section class="section-block" id="prs" aria-labelledby="oss-heading">
           <div class="section-header">
             <h2 id="oss-heading" data-i18n="ossHeading">Selected Open-Source PRs</h2>
-            <span class="section-caption" data-i18n="ossCaption">5 merged upstream</span>
+            <span class="section-caption" data-i18n="ossCaption">7 merged upstream</span>
           </div>
           <ul class="pr-list">
             <li data-i18n-html="pr1">
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/QwenLM/qwen-code/pull/19510" target="_blank" rel="noopener noreferrer"><code>QwenLM/qwen-code#19510</code></a>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">MCP Runtime</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Exempted trusted first-party in-process <code>channel_loop</code> MCP bindings from
+                wildcard <code>mcp.excluded</code> via exact <code>MCPServerConfig</code> ownership
+                pinning and anti-spoofing guards, while enforcing <code>mcp.allowed</code> runtime
+                admission and safe-mode semantics.
+              </p>
+            </li>
+            <li data-i18n-html="pr2">
+              <div class="pr-meta-row">
+                <span class="pr-head">
+                  <a href="https://github.com/google-gemini/gemini-cli/pull/30597" target="_blank" rel="noopener noreferrer"><code>google-gemini/gemini-cli#30597</code></a>
+                </span>
+                <span class="pr-tags">
+                  <span class="tag">Context &amp; Cache</span>
+                  <time datetime="2026-12">2026-12</time>
+                </span>
+              </div>
+              <p class="pr-desc">
+                Made <code>collapseOlderFunctionResponses</code> idempotent and gated
+                memory-pressure collapsing behind a <code>128 KiB</code> batch reclaimable-byte
+                hysteresis threshold (<code>COLLAPSE_MIN_RECLAIMABLE_BYTES</code>) so implicit
+                prompt caching stays intact across long sessions.
+              </p>
+            </li>
+            <li data-i18n-html="pr3">
               <div class="pr-meta-row">
                 <span class="pr-head">
                   <a href="https://github.com/bytedance/deer-flow/pull/9123" target="_blank" rel="noopener noreferrer"><code>bytedance/deer-flow#9123</code></a>
@@ -242,7 +276,7 @@
                 synchronous TLS trust-store loads for inline-byte attachments.
               </p>
             </li>
-            <li data-i18n-html="pr2">
+            <li data-i18n-html="pr4">
               <div class="pr-meta-row">
                 <span class="pr-head">
                   <a href="https://github.com/stablyai/orca/pull/61193" target="_blank" rel="noopener noreferrer"><code>stablyai/orca#61193</code></a>
@@ -259,7 +293,7 @@
                 display-only update approval handling.
               </p>
             </li>
-            <li data-i18n-html="pr3">
+            <li data-i18n-html="pr5">
               <div class="pr-meta-row">
                 <span class="pr-head">
                   <a href="https://github.com/NousResearch/hermes-agent/pull/166303" target="_blank" rel="noopener noreferrer"><code>NousResearch/hermes-agent#166303</code></a>
@@ -276,7 +310,7 @@
                 isolation.
               </p>
             </li>
-            <li data-i18n-html="pr4">
+            <li data-i18n-html="pr6">
               <div class="pr-meta-row">
                 <span class="pr-head">
                   <a href="https://github.com/QwenLM/qwen-code/pull/19500" target="_blank" rel="noopener noreferrer"><code>QwenLM/qwen-code#19500</code></a>
@@ -291,7 +325,7 @@
                 <code>EPIPE</code> and child-exit stream teardown races in Linux CI.
               </p>
             </li>
-            <li data-i18n-html="pr5">
+            <li data-i18n-html="pr7">
               <div class="pr-meta-row">
                 <span class="pr-head">
                   <a href="https://github.com/amosblomqvist/learnharness/pull/1216" target="_blank" rel="noopener noreferrer"><code>amosblomqvist/learnharness#1216</code></a>
