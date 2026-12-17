@@ -51,4 +51,4 @@ NSFC Key Project, Beijing Institute of Technology — DuckDB / MCP / Linux Landl
 - **Agent Harness & Runtime Engineering**: Task-scoped orchestration, prompt-cache-aware agent forking, resumable checkpoint state machines, regression-gated skill evolution.
 - **Sandboxed Execution & Isolation**: Docker / gVisor / Linux Landlock isolation, externalized credential boundaries, heartbeat lease scheduling, generation fencing.
 - **Async Gateways & Plugin Systems**: Non-blocking Python `asyncio` I/O, resilient subprocess/IPC harnesses, declarative plugin schemas (Manifest v2), cross-platform coding-agent CLI runtimes.
-- **Neural-Symbolic Multimodal Retrieval**: DuckDB / nsQL symbolic spatio-temporal adjudication, budgeted VLM evidence verification, leak-free evaluation harnesses.
+- **Neural-Symbolic Multimodal Retrieval**: DuckDB / nsQL symbolic spatio-temporal adjudication and budgeted VLM evidence verification.

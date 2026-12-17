@@ -59,7 +59,7 @@
       interest3:
         "<strong>Async Gateways &amp; Plugin Systems</strong> — Non-blocking Python <code>asyncio</code> I/O, resilient subprocess/IPC harnesses, declarative plugin schemas (Manifest v2), and cross-platform coding-agent CLI runtimes.",
       interest4:
-        "<strong>Neural-Symbolic Multimodal Retrieval</strong> — Combining DuckDB / nsQL symbolic spatio-temporal adjudication with budgeted VLM evidence verification and leak-free evaluation harnesses.",
+        "<strong>Neural-Symbolic Multimodal Retrieval</strong> — Combining DuckDB / nsQL symbolic spatio-temporal adjudication with budgeted VLM evidence verification.",
       footerCopy: "© 2026 Zijun Hu",
       footerEmail: "Email",
     },
@@ -122,7 +122,7 @@
       interest3:
         "<strong>异步网关与插件体系</strong> — 非阻塞 Python <code>asyncio</code> I/O、高可靠子进程/IPC 测试框架、声明式插件 Schema（Manifest v2）与跨平台 Coding Agent CLI。",
       interest4:
-        "<strong>神经符号多模态检索</strong> — 结合 DuckDB / nsQL 符号时空三值裁决、预算约束下的 VLM 视觉取证与防泄露评测 Harness。",
+        "<strong>神经符号多模态检索</strong> — 结合 DuckDB / nsQL 符号时空三值裁决与预算约束下的 VLM 视觉取证。",
       footerCopy: "© 2026 胡自骏",
       footerEmail: "邮箱",
     },
